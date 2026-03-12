@@ -1,0 +1,4 @@
+## Pages
+- [Configurações - Sigga Sistemas](/settingsmodule): No description available
+- [Dashboard - Sigga Sistemas](/home): Sistema de gestão premium para restaurantes
+- [Usuários - Sigga Sistemas](/gerenciarusuariosmodule): No description available
